@@ -25,7 +25,7 @@ char operator = sc.next().charAt(0);
   }
 
 
-
+    sc.close();
     }
     
 }

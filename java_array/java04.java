@@ -22,6 +22,6 @@ public static  int getlargest(int number[]){
     public static void main(String[] args) {
       int number[] = {0,2,6,12,5};
       System.out.println("largest value is : " + getlargest(number));
-       
+      
     }
 }
