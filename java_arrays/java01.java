@@ -34,5 +34,6 @@ System.out.println("not found");
     System.out.println();
 }
   search(matrix,56);
+  sc.close();
 }
 }
