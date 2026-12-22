@@ -12,6 +12,7 @@ public class java03 {
             i++;
         }
         System.out.println(sum);
+        sc.close();
     }
 
 }

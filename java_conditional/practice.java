@@ -15,5 +15,6 @@ public class practice {
     } else{
         System.out.println("zero");
     }
+    sc.close();
     }
 }

@@ -12,6 +12,7 @@ public class java09 {
             System.out.println(n);
          } while(true);
          System.out.println("multiple of 10");
+         sc.close();
         }
     }
 

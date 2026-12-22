@@ -12,8 +12,9 @@ public class java11 {
                 continue;
             }
             System.out.println(n);
+            sc.close();
          } while(true);
 
-        
-        } 
+    
+     }
 }

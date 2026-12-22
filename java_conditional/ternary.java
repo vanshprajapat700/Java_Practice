@@ -15,5 +15,6 @@ System.out.print("enter marks :" );
   String result = (marks>=33) ? "pass" : "fail";
      System.out.println(result);
 
+     sc.close();
 }
 }

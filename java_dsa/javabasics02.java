@@ -10,7 +10,7 @@ public class javabasics02{
         double average = (a+b+c)/3;
         System.out.println("Average " + average);
 
-
+    sc.close();
 
     }
 }

@@ -13,5 +13,7 @@ public class java02 {
       int b = sc.nextInt();
        int sum = calculatesum(a,b) ; //arguments or actual parameter
        System.out.println("summ is :" + sum);
+
+       sc.close();
     }
 }

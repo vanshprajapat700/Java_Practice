@@ -1,5 +1,4 @@
 package java_array;
-import  java.util.*;
 public class java04 {
 //largest number in array
 public static  int getlargest(int number[]){

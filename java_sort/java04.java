@@ -1,7 +1,7 @@
 package java_sort;
 //inbult sort
 import java.util.Arrays;
-import java.util.Collections;
+//import java.util.Collections;
 public class java04 {
 
 public static void printarr(int arr[]){

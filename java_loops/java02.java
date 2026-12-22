@@ -13,6 +13,6 @@ public class java02 {
         System.out.print(counter +" ");
             counter++;
         }
-        
+       sc.close(); 
     }
 }

@@ -14,6 +14,7 @@ public class javabasic02 {
         } else {
             System.out.println("odd");
         }
+        sc.close();
 
     }
 }

@@ -43,7 +43,7 @@ public class javabasic01 {
     //   double d = 80;
     //   int ans =(int)( a + b + c + d);
     //   System.out.println(ans);
-
+sc.close();
     } 
   }
 
