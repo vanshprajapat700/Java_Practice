@@ -18,6 +18,6 @@ public class java04 {
             int newnumber = newbitmask & n;
             System.out.println(newnumber);
         }
-
+      sc.close();
     }
 }
